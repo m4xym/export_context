@@ -1,0 +1,29 @@
+[project]
+name = "agent-context"
+version = "0.1.0"
+description = "Repository context exporter for agentic software development"
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "pathspec>=0.12.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
